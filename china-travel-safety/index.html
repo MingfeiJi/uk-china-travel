@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en-GB"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Is China Safe for UK Travellers? Your 2026 Safety Setup</title><meta name="description" content="Is China safe for UK travellers in 2026? The honest answer, plus the 3-step safety setup (insurance, emergency numbers, connectivity) before you fly."><link rel="canonical" href="https://mingfeiji.github.io/uk-china-travel/china-travel-safety/"><link rel="alternate" hreflang="en-GB" href="https://mingfeiji.github.io/uk-china-travel/china-travel-safety/"><link rel="alternate" hreflang="x-default" href="https://mingfeiji.github.io/uk-china-travel/china-travel-safety/"><meta property="og:type" content="website"><meta property="og:title" content="Is China Safe for UK Travellers? Your 2026 Safety Setup"><meta property="og:description" content="Is China safe for UK travellers in 2026? The honest answer, plus the 3-step safety setup (insurance, emergency numbers, connectivity) before you fly."><meta property="og:url" content="https://mingfeiji.github.io/uk-china-travel/china-travel-safety/"><meta name="twitter:card" content="summary_large_image"><link rel="sitemap" href="/sitemap-index.xml"><!-- 全站事件捕获：任何带 data-ph-event 的元素被点击都会上报（CTA/affiliate/lead 钩子） --><script>
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('[data-ph-event]') : null;
+    if (!el) return;
+    var name = el.getAttribute('data-ph-event');
+    var props = {};
+    try { props = JSON.parse(el.getAttribute('data-ph-props') || '{}'); } catch (_) {}
+    if (window.posthog) window.posthog.capture(name, props);
+    else console.log('[analytics:stub]', name, props);
+  });
+</script><link rel="stylesheet" href="/uk-china-travel/_astro/china-travel-safety.BSW6n1H8.css"></head> <body class="bg-white text-gray-900 antialiased"> <header class="border-b border-gray-200"> <nav class="max-w-3xl mx-auto px-4 h-14 flex items-center justify-between"> <a href="/uk-china-travel/" class="font-bold text-[var(--brand)] no-underline">Inbound China · UK Guide</a> <a href="/uk-china-travel/china-travel-safety" class="text-sm text-gray-600 no-underline hover:text-[var(--brand)]">Safety</a> </nav> </header> <main class="max-w-3xl mx-auto px-4 py-8">  <h1 class="text-3xl font-extrabold leading-tight mb-3">Is China safe for UK travellers in 2026?</h1> <p class="text-gray-700 mb-6">
+Short answer: yes — violent crime against tourists is rare and cities feel very safe. The risks that actually catch UK visitors out are different: an uninsured medical bill, getting cut off from the internet, and a few well-known scams. Here's the 5-minute setup that handles all three.
+</p> <div class="rounded-xl border border-gray-200 p-5 mb-8 bg-gray-50"> <h2 class="text-xl font-bold mb-2">Your 3-step China safety setup</h2> <ol class="list-decimal pl-5 space-y-2 text-gray-800"> <li><strong>Cover the big risk — insurance.</strong> No GHIC in China, hospitals want payment upfront, evacuation home can cost £25,000+. <a href="/uk-china-travel/guides/travel-insurance-for-china-uk-2026" class="text-[var(--brand)]">Read the UK insurance guide →</a></li> <li><strong>Stay connected — eSIM.</strong> Google, WhatsApp and maps are blocked; a travel eSIM gets you online (and able to call for help) from the moment you land.</li> <li><strong>Save the emergency numbers.</strong> 110 police · 120 ambulance · 119 fire. Carry your passport.</li> </ol> </div> <a href="#checklist" class="block w-full sm:w-auto text-center font-semibold rounded-lg px-5 py-3 my-3 text-white bg-[var(--brand)] hover:opacity-90 transition no-underline" rel="nofollow" target="_self" data-ph-event="affiliate_click" data-ph-props="{&#34;type&#34;:&#34;insurance&#34;,&#34;configured&#34;:false}"> ➡️ Sort your China travel insurance first </a>  <a href="#checklist" class="block w-full sm:w-auto text-center font-semibold rounded-lg px-5 py-3 my-3 text-white bg-[var(--brand)] hover:opacity-90 transition no-underline" rel="nofollow" target="_self" data-ph-event="affiliate_click" data-ph-props="{&#34;type&#34;:&#34;esim&#34;,&#34;configured&#34;:false}"> ➡️ Get a China travel eSIM that works around the Great Firewall </a>  <section id="checklist" class="my-10 rounded-xl border border-red-200 bg-red-50 p-6"> <h2 class="text-xl font-bold mb-1">📋 Free: China Pre-Trip Safety Checklist (PDF)</h2> <p class="text-gray-700 mb-4">Insurance must-haves, emergency cards (110 / 120 / 119), connectivity and scam-avoidance — on one page. Unsubscribe anytime.</p> <form id="lead-form" class="flex flex-col sm:flex-row gap-3" data-endpoint> <input type="email" name="email" required placeholder="your@email.com" class="flex-1 rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-400"> <input type="text" name="whatsapp" placeholder="WhatsApp (optional)" class="flex-1 rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-400"> <button type="submit" class="font-semibold rounded-lg px-5 py-3 text-white bg-[var(--brand)] hover:opacity-90 transition" data-ph-event="lead_submit_click">Send me the checklist</button> </form> <p id="lead-msg" class="mt-3 text-sm font-medium hidden"></p> </section> <script>
+  (function () {
+    var form = document.getElementById('lead-form');
+    if (!form) return;
+    var msg = document.getElementById('lead-msg');
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      var endpoint = form.getAttribute('data-endpoint');
+      var data = { email: form.email.value, whatsapp: form.whatsapp.value };
+      function ok() {
+        msg.textContent = '✅ Thanks! Check your inbox for the checklist.';
+        msg.className = 'mt-3 text-sm font-medium text-green-700';
+        form.reset();
+        if (window.posthog) window.posthog.capture('lead_captured', { has_whatsapp: !!data.whatsapp });
+        else console.log('[lead:stub]', data);
+      }
+      if (!endpoint) { ok(); return; } // 本地原型模式
+      try {
+        var res = await fetch(endpoint, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data),
+        });
+        if (res.ok) ok();
+        else throw new Error('bad status');
+      } catch (_) {
+        msg.textContent = '⚠️ Something went wrong — please try again.';
+        msg.className = 'mt-3 text-sm font-medium text-red-700';
+      }
+    });
+  })();
+</script>  </main> <footer class="border-t border-gray-200 mt-12"> <div class="max-w-3xl mx-auto px-4 py-6 text-xs text-gray-500 space-y-1"> <p>Independent travel guide for UK visitors to China. Some links are affiliate links.</p> <p>General information only — not medical, legal or financial advice. Verify current rules with <a href="https://www.gov.uk/foreign-travel-advice/china" class="text-gray-600">GOV.UK</a>.</p> </div> </footer> </body></html>
